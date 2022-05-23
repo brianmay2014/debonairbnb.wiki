@@ -58,3 +58,24 @@
   * When viewing or editing my estate
     * I can click "Delete" to permanently delete a estate
       * with confirmation so that I do not accidentally delete an estate!
+
+## Charters (Bookings)
+
+### Create Bookings
+
+* As a logged in patron viewing an estate, I should be able to charter the estate for blocks of time where it is available.
+
+### Viewing Bookings
+
+* As a logged in or logged out patron, I should be able to see all of my bookings on the `/charters` route.
+* As a hosting patron, I should be able to see all of my outstanding and upcoming charters.
+
+### Updating Bookings
+
+* As a patron, I can update the dates of my charter if the estate has availability.  
+
+### Deleting Booking
+
+* As a hosting patron, I can cancel charters when I can no longer host my estate for a future engagement.
+* As a patron chartering an estate, I can cancel my charter if I can no longer make it during a particular time period. 
+   * I understand that there may be  penalties associated for canceling my charter close to the booking.
