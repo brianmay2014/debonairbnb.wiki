@@ -1,77 +1,91 @@
-![Debonairbnb (1)](https://user-images.githubusercontent.com/97479364/169921429-3e6def73-ceef-4daa-b671-37fbc84a6e73.png)
-### Table users 
+
+![image](https://user-images.githubusercontent.com/8377372/170142019-81bf8abd-13d4-4be4-890d-f95eb200a58c.png)
+
+
+### DB Schema Code for dbdiagram.io for easy updating!
+```Table users 
 {
-  id int [pk, increment],
-  firstName varchar,
-  lastname varchar,
-  userName varchar,
-  email varchar,
-  hashedPassword varchar,
+  id int [pk, increment]
+  firstName varchar
+  lastname varchar
+  userName varchar
+  email varchar
+  hashedPassword varchar
   bio varchar
 }
 
-### Table estates 
+Table estates 
 {
-  id int [pk, increment],
-  ownerId int,
-  title varchar,
-  description varchar,
-  type varchar,
-  address varchar,
-  city varchar,
-  state varchar,
-  zipcode int,
+  id int [pk, increment]
+  ownerId int
+  title varchar
+  description varchar
+  type varchar
+  address varchar
+  city varchar
+  state varchar
+  zipcode int
   nightlyRate int
 }
 
-### Table critiques 
+Table critiques 
 {
-  id int [pk, increment],
-  userId int,
-  estateId int,
-  rating int,
+  id int [pk, increment]
+  userId int
+  estateId int
+  rating int
   comment varchar
 }
 
-### Table charters 
+Table charters 
 {
-  id int [pk, increment],
-  estateId int,
-  userId int,
-  guestNum int,
-  startDate date,
+  id int [pk, increment]
+  estateId int
+  userId int
+  guestNum int
+  startDate date
   endDate date
 }
 
-### Table estateImages 
+Table estateImages 
 {
-  id int [pk, increment],
-  estateId int,
-  url varchar,
+  id int [pk, increment]
+  estateId int
+  url varchar
   title varchar
 }
 
-### Table favoritedEstates 
+Table favoritedEstates 
 {
-  id int [pk, increment],
-  userId int,
+  id int [pk, increment]
+  userId int
   estateId int
 }
 
-### Table relationships
+Table messages {
+  id int [pk, increment]
+  senderId int
+  recipientId int
+  content text
+  seen boolean
+}
 
-Ref: "estates"."id" < "estateImages"."estateId"
+Ref: estates.id > estateImages.estateId
 
-Ref: "users"."id" < "estates"."ownerId"
+Ref: users.id > estates.ownerId
 
-Ref: "estates"."id" < "charters"."estateId"
+Ref: estates.id > charters.estateId
 
-Ref: "users"."id" < "charters"."userId"
+Ref: users.id > charters.userId
 
-Ref: "users"."id" < "favoritedEstates"."userId"
+Ref: users.id > favoritedEstates.userId
 
-Ref: "estates"."id" < "favoritedEstates"."estateId"
+Ref: estates.id > favoritedEstates.estateId
 
-Ref: "users"."id" < "critiques"."userId"
+Ref: users.id > critiques.userId
 
-Ref: "estates"."id" < "critiques"."estateId"
+Ref: estates.id > critiques.estateId
+
+Ref:  users.id > messages.senderId
+
+Ref: users.id > messages.recipientId```
