@@ -108,7 +108,7 @@
    * A patron can search by location, or estate name, and results will filtered by the query.
    * When a patron's search returns no results, there is a message saying that no results were found.
 
-## Bonus Features:
+## Bonus Features
 
 ### Messages
 
