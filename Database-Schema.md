@@ -10,7 +10,8 @@
   bio varchar
 }
 
-### Table estates {
+### Table estates 
+{
   id int [pk, increment],
   ownerId int,
   title varchar,
@@ -23,7 +24,8 @@
   nightlyRate int
 }
 
-### Table critiques {
+### Table critiques 
+{
   id int [pk, increment],
   userId int,
   estateId int,
@@ -31,7 +33,8 @@
   comment varchar
 }
 
-### Table charters {
+### Table charters 
+{
   id int [pk, increment],
   estateId int,
   userId int,
@@ -40,14 +43,16 @@
   endDate date
 }
 
-### Table estateImages {
+### Table estateImages 
+{
   id int [pk, increment],
   estateId int,
   url varchar,
   title varchar
 }
 
-### Table favoritedEstates {
+### Table favoritedEstates 
+{
   id int [pk, increment],
   userId int,
   estateId int
