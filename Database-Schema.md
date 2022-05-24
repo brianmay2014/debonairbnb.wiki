@@ -58,6 +58,8 @@
   estateId int
 }
 
+### Table relationships
+
 Ref: "estates"."id" < "estateImages"."estateId"
 
 Ref: "users"."id" < "estates"."ownerId"
