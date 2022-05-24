@@ -79,3 +79,39 @@
 * As a hosting patron, I can cancel charters when I can no longer host my estate for a future engagement.
 * As a patron chartering an estate, I can cancel my charter if I can no longer make it during a particular time period. 
    * I understand that there may be  penalties associated for canceling my charter close to the booking.
+
+## Critiques (Reviews)
+
+### Creating Critiques
+
+* As a logged out patron, I will be redirected to the login page upon attempt to write a critique on an estate.
+* As a logged in patron, I can leave a critique on an estate by navigating to the estate page and filling out the form on the estate page.
+
+### Viewing Critiques
+
+* As a patron, I can see all critiques posted on every estate, regardless of log in state.
+
+### Updating Critiques
+
+* As a logged in patron, I can edit any critique I have left on any estate by navigating to the estate page and clicking on the "modify" button near my critique.
+
+### Deleting Critiques
+
+* As a logged in patron, I can delete any critique I have left on any estate by navigating to the estate page and clicking on the "dispose" button near my critique.
+
+## Estate Search
+
+* There will be a search bar in the main navigation bar on every page, there will be a date range selector to the right of the search bar.
+* Clicking search will redirect to the `/search` page.
+   * A patron can click the search bar with nothing filled in for all results
+   * A patron can select specific dates, and results will be filtered by estates available for only those dates
+   * A patron can search by location, or estate name, and results will filtered by the query.
+   * When a patron's search returns no results, there is a message saying that no results were found.
+
+## Bonus Features:
+
+### Messages
+
+* On the patron's charter page, there will be an option to send a message to the host patron.
+* A live chat window will pop up beneath the confirmed charter booking
+
