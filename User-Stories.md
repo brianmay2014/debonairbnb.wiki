@@ -37,7 +37,8 @@
 
 ### Viewing Estates
 
-* As a logged in or logged out patron, I want to be able to view a selection of Estates. (todo: which? how?)
+* As a logged in or logged out patron, I want to be able to view a selection of Estates.
+* Default view for the homepage will be the top 16 estates based off critiques.
   * When I'm on the `/estates` page - (home page will act as the /estates page)
     * I should see a selection of estates (possibly organized by type or category)
       * So that I can easily find other estates  to charter.
