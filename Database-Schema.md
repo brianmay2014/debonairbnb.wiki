@@ -20,7 +20,7 @@ Table estates
   ownerId int
   title varchar
   description varchar
-  type varchar
+  type int
   address varchar
   city varchar
   state varchar
@@ -70,11 +70,18 @@ Table messages {
   seen boolean
 }
 
+Table estateTypes {
+  id int [pk, increment]
+  name varchar
+}
+
 Ref: estates.id > estateImages.estateId
 
 Ref: users.id > estates.ownerId
 
 Ref: estates.id > charters.estateId
+
+Ref: estateTypes.id> estates.type
 
 Ref: users.id > charters.userId
 
