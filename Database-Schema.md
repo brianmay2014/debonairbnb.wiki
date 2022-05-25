@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/8377372/170142019-81bf8abd-13d4-4be4-890d-f95eb200a58c.png)
+![image](https://user-images.githubusercontent.com/8377372/170371135-a2c87bc8-5e02-49a9-b474-1ebd501a4131.png)
 
 
 ### DB Schema Code for dbdiagram.io for easy updating!
@@ -96,3 +96,6 @@ Ref: estates.id > critiques.estateId
 Ref:  users.id > messages.senderId
 
 Ref: users.id > messages.recipientId```
+
+
+
