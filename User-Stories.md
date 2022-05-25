@@ -38,7 +38,7 @@
 ### Viewing Estates
 
 * As a logged in or logged out patron, I want to be able to view a selection of Estates. (todo: which? how?)
-  * When I'm on the `/estates` page
+  * When I'm on the `/estates` page - (home page will act as the /estates page)
     * I should see a selection of estates (possibly organized by type or category)
       * So that I can easily find other estates  to charter.
    * I should be able to search  for estates by location and availability.
@@ -102,11 +102,12 @@
 ## Estate Search
 
 * There will be a search bar in the main navigation bar on every page, there will be a date range selector to the right of the search bar.
-* Clicking search will redirect to the `/search` page.
+* Clicking search will refresh the home page with results.
    * A patron can click the search bar with nothing filled in for all results
    * A patron can select specific dates, and results will be filtered by estates available for only those dates
    * A patron can search by location, or estate name, and results will filtered by the query.
    * When a patron's search returns no results, there is a message saying that no results were found.
+   * Patrons will be able to filter results shown by the type selector, refreshing the results below
 
 ## Bonus Features
 
@@ -114,4 +115,5 @@
 
 * On the patron's charter page, there will be an option to send a message to the host patron.
 * A live chat window will pop up beneath the confirmed charter booking
+* A hosting patron will have the option to send a message for all bookings, the messages will display underneath the charter in their `charters` page
 
