@@ -33,6 +33,7 @@ Welcome to the debonairbnb wiki!
 * Patrons that are logged in or logged out can use the search functionality
 * Estates will be searchable by location keyword and date availability
 * Search results will be displayed within a Google Map viewing option
+* Search results will be able to be filtered by estate type
 
 ## 5. Bonus: Messaging:
 * A live chat will be available to communicate charter details between patrons owning and patrons requesting charter
