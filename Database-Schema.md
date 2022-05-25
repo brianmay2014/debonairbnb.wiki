@@ -1,5 +1,6 @@
 
-![image](https://user-images.githubusercontent.com/8377372/170384779-8a9b8b3c-66de-4aa9-98fc-470fcacf23a9.png)
+![image](https://user-images.githubusercontent.com/8377372/170385075-9b723004-989a-4c2b-bbcf-3e5936e3529d.png)
+
 
 
 
@@ -59,7 +60,6 @@ Table estateImages
 
 Table favoritedEstates 
 {
-  id int [pk, increment]
   userId int
   estateId int
 }
