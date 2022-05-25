@@ -17,7 +17,7 @@ Welcome to the debonairbnb wiki!
 * Patrons can edit the estates they have uploaded to the site
 * Patrons can delete their estates from the site
 
-## 2. Critique
+## 2. Critiques
 * Patrons can create new critiques on existing estates when logged in
 * Patrons can view all critiques from all patrons while logged in or while logged out
 * Patrons can edit critiques that they have submitted on estates
