@@ -1,6 +1,6 @@
 # User Stories
 
-## Patrons (user)
+## Patrons (User)
 
 ### Sign Up
 
@@ -94,11 +94,11 @@
 
 ### Updating Critiques
 
-* As a logged in patron, I can edit any critique I have left on any estate by navigating to the estate page and clicking on the "modify" button near my critique.
+* As a logged in patron, I can edit any critique I have left on any estate by navigating to the estate page and clicking on the "polish" button near my critique.
 
 ### Deleting Critiques
 
-* As a logged in patron, I can delete any critique I have left on any estate by navigating to the estate page and clicking on the "dispose" button near my critique.
+* As a logged in patron, I can delete any critique I have left on any estate by navigating to the estate page and clicking on the "expunge" button near my critique.
 
 ## Estate Search
 
