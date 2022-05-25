@@ -1,9 +1,11 @@
 
-![image](https://user-images.githubusercontent.com/8377372/170371135-a2c87bc8-5e02-49a9-b474-1ebd501a4131.png)
+![image](https://user-images.githubusercontent.com/8377372/170384779-8a9b8b3c-66de-4aa9-98fc-470fcacf23a9.png)
+
 
 
 ### DB Schema Code for dbdiagram.io for easy updating!
-```Table users 
+```
+Table users 
 {
   id int [pk, increment]
   firstName varchar
@@ -75,27 +77,24 @@ Table estateTypes {
   name varchar
 }
 
-Ref: estates.id > estateImages.estateId
+Ref: estates.id < estateImages.estateId
 
-Ref: users.id > estates.ownerId
+Ref: users.id < estates.ownerId
 
-Ref: estates.id > charters.estateId
+Ref: estates.id < charters.estateId
 
-Ref: estateTypes.id> estates.type
+Ref: estateTypes.id < estates.type
 
-Ref: users.id > charters.userId
+Ref: users.id < charters.userId
 
-Ref: users.id > favoritedEstates.userId
+Ref: users.id < favoritedEstates.userId
 
-Ref: estates.id > favoritedEstates.estateId
+Ref: estates.id < favoritedEstates.estateId
 
-Ref: users.id > critiques.userId
+Ref: users.id < critiques.userId
 
-Ref: estates.id > critiques.estateId
+Ref: estates.id < critiques.estateId
 
-Ref:  users.id > messages.senderId
+Ref:  users.id < messages.senderId
 
-Ref: users.id > messages.recipientId```
-
-
-
+Ref: users.id < messages.recipientId```
