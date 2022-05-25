@@ -16,6 +16,9 @@ Welcome to the debonairbnb wiki!
 * Patrons can look through their uploaded estates to the site
 * Patrons can edit the estates they have uploaded to the site
 * Patrons can delete their estates from the site
+* Estates will have a type assigned to them upon creation
+    * Types are pre-set by the seeding data for the type of estate (Castles, Mansions, Islands, etc.)
+    * Estates can be searched or filtered by their type
 
 ## 2. Critiques
 * Patrons can create new critiques on existing estates when logged in
